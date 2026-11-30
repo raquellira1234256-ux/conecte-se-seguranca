@@ -1,0 +1,393 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef4fa;
+    color: #263747;
+}
+
+header {
+    background-color: #164b78;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #103957;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+section h2 {
+    color: #164b78;
+}
+
+footer {
+    background-color: #103957;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.cartao {
+    background-color: #f0f6fc;
+    border: 1px solid #cbddec;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.cartao h3 {
+    color: #164b78;
+}
+
+.cartao button {
+    background-color: #164b78;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cartao button:hover {
+    background-color: #24699e;
+}
+
+.explicacao {
+    color: #263747;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#senhaTeste {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #9bb8d1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#senhas button {
+    background-color: #164b78;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#resultadoSenha {
+    font-weight: bold;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+#quiz {
+    text-align: center;
+}
+
+#alternativasQuiz {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.alternativa {
+    padding: 15px;
+    border: 2px solid #164b78;
+    background-color: white;
+    color: #164b78;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.alternativa:hover {
+    background-color: #e2effb;
+}
+
+.alternativa:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+#proximaPergunta,
+#reiniciarQuiz {
+    background-color: #164b78;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#feedbackQuiz {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#resultadoQuiz {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.ajuda-oficial {
+    background-color: #e4eff9;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.ajuda-oficial h3 {
+    color: #164b78;
+}
+
+.ajuda-oficial a {
+    color: #145b91;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.ajuda-oficial a:hover {
+    color: #0b3454;
+}
+
+#vitima li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #dceafa;
+    padding: 35px;
+    overflow: hidden;
+}
+
+.apresentacao-conteudo {
+    flex: 1;
+}
+
+.apresentacao h2 {
+    font-size: 30px;
+    color: #164b78;
+}
+
+.apresentacao p {
+    line-height: 1.7;
+}
+
+.imagem-seguranca {
+    flex: 1;
+}
+
+.imagem-seguranca img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+}
+
+.botao-inicio {
+    display: inline-block;
+    background-color: #164b78;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.botao-inicio:hover {
+    background-color: #24699e;
+}
+
+#sobre {
+    line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .apresentacao h2 {
+        font-size: 24px;
+    }
+}
+
+.acessibilidade {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.acessibilidade button {
+    padding: 10px 15px;
+    background-color: #164b78;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#referencias a {
+    color: #145b91;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#referencias a:hover {
+    color: #0b3454;
+}
+
+.aviso-fontes {
+    background-color: #e4eff9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#guia {
+    line-height: 1.7;
+}
+
+#guia .cartao button {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+#guia .explicacao {
+    text-align: left;
+    margin-top: 15px;
+    font-weight: normal;
+}
+
+#guia .explicacao h4 {
+    color: #164b78;
+}
+
+#guia .explicacao li {
+    margin-bottom: 10px;
+}
+
+#guia {
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+#guia h2 {
+    font-size: 28px;
+}
+
+#guia h3 {
+    font-size: 23px;
+}
+
+#guia h4 {
+    font-size: 21px;
+}
+
+#guia button {
+    min-height: 52px;
+    font-size: 18px;
+    padding: 14px;
+}
+
+#guia li {
+    margin-bottom: 15px;
+}
+
+#guia .explicacao {
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+#guia button:focus,
+#guia a:focus {
+    outline: 3px solid #e6a52e;
+    outline-offset: 4px;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo-titulo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-titulo h1 {
+    margin: 0;
+}

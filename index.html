@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conecte-se com Segurança</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-titulo">
+            <img src="Imagens/logo.png" alt="Logo do projeto">
+        <h1>Conecte-se com Segurança</h1>
+        <p>Aprenda a navegar na internet com segurança!</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#golpes">Golpes virtuais</a>
+        <a href="#senhas">Proteção de senhas</a>
+        <a href="#dicas">Dicas de segurança</a>
+        <a href="#vitima">Fui vítima de um golpe</a>
+        <a href="#referencias">Referências</a>
+        <a href="#guia">Aprenda a usar dispotivos</a>
+    </nav>
+
+    <main>
+
+        <div class="acessibilidade">
+
+    <span>Tamanho do texto:</span>
+
+    <button onclick="alterarTexto(1)">
+        A+
+    </button>
+
+    <button onclick="alterarTexto(-1)">
+        A-
+    </button>
+
+    <button onclick="resetarTexto()">
+        Normal
+    </button>
+
+</div>
+
+        <section id="inicio" class="apresentacao">
+
+    <div class="apresentacao-conteudo">
+
+        <h2>Sua segurança começa com informação!</h2>
+
+        <p>
+            Aprenda a identificar golpes virtuais,
+            proteger suas informações pessoais e
+            navegar na internet com mais tranquilidade.
+        </p>
+
+        <a href="#golpes" class="botao-inicio">
+            Aprender a se proteger
+        </a>
+
+    </div>
+
+    <div class="imagem-seguranca">
+        <img
+            src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600"
+            alt="Ilustração de segurança digital"
+        >
+    </div>
+
+</section>
+
+<section id="sobre">
+
+    <h2>Sobre o projeto</h2>
+
+    <p>
+        O Conecte-se com Segurança é um projeto educativo
+        que busca compartilhar conhecimentos sobre
+        segurança digital com a comunidade.
+    </p>
+
+    <p>
+        Nosso objetivo é ajudar pessoas de diferentes
+        idades a reconhecer ameaças virtuais e utilizar
+        a tecnologia de maneira mais consciente e segura.
+    </p>
+
+</section>
+
+<section id="guia">
+
+    <h2>💻 Guia de uso de dispositivos</h2>
+
+    <p>
+        Nunca é tarde para aprender!
+        Descubra como utilizar seu celular e notebook
+        com mais facilidade e segurança.
+    </p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+
+            <h3>📱 Aprenda a usar o celular</h3>
+
+            <p>
+                Aprenda as funções básicas do seu
+                smartphone com explicações simples.
+            </p>
+
+            <button onclick="mostrarGuia('celular')">
+                Ver aulas
+            </button>
+
+            <div id="celular" class="explicacao"></div>
+
+        </div>
+
+        <div class="cartao">
+
+            <h3>💻 Aprenda a usar o notebook</h3>
+
+            <p>
+                Aprenda a utilizar o computador,
+                navegar na internet e organizar arquivos.
+            </p>
+
+            <button onclick="mostrarGuia('notebook')">
+                Ver aulas
+            </button>
+
+            <div id="notebook" class="explicacao"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <section id="golpes">
+    <h2>🚨 Aprenda a identificar golpes</h2>
+
+    <p>Conheça alguns golpes comuns na internet e saiba como se proteger.</p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+            <h3>💸 Golpe do Pix falso</h3>
+            <p>Criminosos podem enviar comprovantes falsos de pagamento.</p>
+            <button onclick="mostrarDica('pix')">
+                Saiba como se proteger
+            </button>
+            <p id="pix" class="explicacao"></p>
+        </div>
+
+        <div class="cartao">
+            <h3>📱 Golpe do WhatsApp</h3>
+            <p>Alguém pode fingir ser um familiar ou amigo para pedir dinheiro.</p>
+            <button onclick="mostrarDica('whatsapp')">
+                Saiba como se proteger
+            </button>
+            <p id="whatsapp" class="explicacao"></p>
+        </div>
+
+        <div class="cartao">
+            <h3>🔗 Phishing</h3>
+            <p>Mensagens falsas tentam roubar suas informações através de links.</p>
+            <button onclick="mostrarDica('phishing')">
+                Saiba como se proteger
+            </button>
+            <p id="phishing" class="explicacao"></p>
+        </div>
+
+    </div>
+</section>
+
+       <section id="senhas">
+
+    <h2>🔐 Proteja suas senhas</h2>
+
+    <p>
+        Uma senha forte ajuda a proteger suas contas
+        contra invasões.
+    </p>
+
+    <h3>Como criar uma senha forte?</h3>
+
+    <ul>
+        <li>Use pelo menos 12 caracteres.</li>
+        <li>Combine letras maiúsculas e minúsculas.</li>
+        <li>Utilize números e símbolos.</li>
+        <li>Não use seu nome ou data de nascimento.</li>
+        <li>Não reutilize a mesma senha em vários sites.</li>
+    </ul>
+
+    <h3>Exemplos de senhas</h3>
+
+    <p>❌ Senha fraca: 12345678</p>
+    <p>❌ Senha fraca: senha123</p>
+    <p>✅ Exemplo fictício de senha mais forte: Rio!Cacto7Nuvem#Azul</p>
+
+    <h3>Teste sua senha</h3>
+
+    <p>
+        Digite uma senha fictícia para verificar
+        algumas características de segurança.
+    </p>
+
+    <input
+        type="password"
+        id="senhaTeste"
+        placeholder="Digite uma senha fictícia"
+        autocomplete="off"
+    >
+
+    <button onclick="verificarSenha()">
+        Verificar senha
+    </button>
+
+    <p id="resultadoSenha"></p>
+
+    <p>
+        Atenção: não utilize sua senha verdadeira neste teste.
+    </p>
+
+</section>
+
+        <section id="dicas">
+
+    <h2>📱 Como proteger seu celular</h2>
+
+    <p>
+        Seu celular guarda informações pessoais importantes.
+        Aprenda a protegê-lo!
+    </p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+            <h3>📲 Aplicativos falsos</h3>
+            <p>
+                Aplicativos falsos podem tentar roubar
+                informações pessoais.
+            </p>
+            <button onclick="mostrarDicaCelular('aplicativos')">
+                Ver dica
+            </button>
+            <p id="aplicativos" class="explicacao"></p>
+        </div>
+
+        <div class="cartao">
+            <h3>🔄 Atualizações</h3>
+            <p>
+                Atualizar o celular ajuda a corrigir
+                falhas de segurança.
+            </p>
+            <button onclick="mostrarDicaCelular('atualizacoes')">
+                Ver dica
+            </button>
+            <p id="atualizacoes" class="explicacao"></p>
+        </div>
+
+        <div class="cartao">
+            <h3>🔒 Bloqueio de tela</h3>
+            <p>
+                Proteja seu aparelho contra acessos
+                não autorizados.
+            </p>
+            <button onclick="mostrarDicaCelular('bloqueio')">
+                Ver dica
+            </button>
+            <p id="bloqueio" class="explicacao"></p>
+        </div>
+
+        <div class="cartao">
+            <h3>💬 WhatsApp</h3>
+            <p>
+                Proteja sua conta contra tentativas
+                de invasão.
+            </p>
+            <button onclick="mostrarDicaCelular('whatsappCelular')">
+                Ver dica
+            </button>
+            <p id="whatsappCelular" class="explicacao"></p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="quiz">
+
+    <h2>🧠 Teste seus conhecimentos!</h2>
+
+    <p>
+        Você sabe se proteger na internet?
+        Responda às perguntas e descubra!
+    </p>
+
+    <div id="perguntaQuiz"></div>
+
+    <div id="alternativasQuiz"></div>
+
+    <p id="feedbackQuiz"></p>
+
+    <button id="proximaPergunta" onclick="proxima()">
+        Próxima pergunta
+    </button>
+
+    <div id="resultadoQuiz"></div>
+
+    <button id="reiniciarQuiz" onclick="reiniciar()" style="display:none;">
+        Refazer o quiz
+    </button>
+
+</section>
+
+<section id="vitima">
+
+    <h2>🆘 Fui vítima de um golpe. E agora?</h2>
+
+    <p>
+        Não entre em pânico! Existem medidas que
+        podem ajudar a proteger suas informações
+        e reduzir os prejuízos.
+    </p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+            <h3>💸 Enviei dinheiro para um golpista</h3>
+
+            <p>
+                Entre em contato imediatamente com seu banco
+                pelos canais oficiais e informe a fraude.
+            </p>
+
+            <ul>
+                <li>Conteste a transação.</li>
+                <li>Se foi Pix, solicite o MED.</li>
+                <li>Guarde comprovantes e protocolos.</li>
+                <li>Registre um boletim de ocorrência.</li>
+            </ul>
+        </div>
+
+        <div class="cartao">
+            <h3>🔑 Compartilhei minha senha</h3>
+
+            <p>
+                Se alguém teve acesso à sua senha,
+                proteja suas contas imediatamente.
+            </p>
+
+            <ul>
+                <li>Troque a senha usando um dispositivo confiável.</li>
+                <li>Encerre sessões desconhecidas.</li>
+                <li>Ative a verificação em duas etapas.</li>
+                <li>Troque senhas repetidas em outros serviços.</li>
+            </ul>
+        </div>
+
+        <div class="cartao">
+            <h3>🔗 Cliquei em um link suspeito</h3>
+
+            <p>
+                Clicar em um link não significa necessariamente
+                que seu celular foi invadido.
+            </p>
+
+            <ul>
+                <li>Feche a página suspeita.</li>
+                <li>Não forneça informações pessoais.</li>
+                <li>Não instale aplicativos desconhecidos.</li>
+                <li>Se informou dados bancários, avise seu banco.</li>
+            </ul>
+        </div>
+
+        <div class="cartao">
+            <h3>👮 Preciso denunciar</h3>
+
+            <p>
+                Registre um boletim de ocorrência
+                na Polícia Civil.
+            </p>
+
+            <ul>
+                <li>Guarde prints das conversas.</li>
+                <li>Registre números e endereços utilizados.</li>
+                <li>Guarde comprovantes de pagamentos.</li>
+                <li>Informe datas e horários do ocorrido.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="ajuda-oficial">
+
+        <h3>📚 Onde procurar ajuda oficial?</h3>
+
+        <p>
+            Consulte os canais oficiais para receber
+            orientações e registrar reclamações.
+        </p>
+
+        <p>
+            <a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime"
+               target="_blank" rel="noopener noreferrer">
+                Banco Central - O que fazer em caso de golpe
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora"
+               target="_blank" rel="noopener noreferrer">
+                Ministério da Justiça - Sofri um golpe, e agora?
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+               target="_blank" rel="noopener noreferrer">
+                Registrar ocorrência policial online
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+<section id="referencias">
+
+    <h2>📚 Fontes e materiais educativos</h2>
+
+    <p>
+        Nosso conteúdo utiliza materiais de instituições
+        que trabalham com segurança digital e prevenção
+        de crimes virtuais.
+    </p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+            <h3>CERT.br</h3>
+            <p>
+                Cartilhas sobre golpes, senhas, privacidade,
+                celulares e segurança na internet.
+            </p>
+            <a href="https://cartilha.cert.br/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Acessar cartilhas
+            </a>
+        </div>
+
+        <div class="cartao">
+            <h3>Polícia Federal</h3>
+            <p>
+                Materiais educativos sobre proteção de dados,
+                fraudes e segurança da informação.
+            </p>
+            <a href="https://www.gov.br/pf/pt-br/assuntos/combate-a-crimes-ciberneticos/cartilhas-de-seguranca-da-informacao/cartilhas-de-seguranca"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar materiais
+            </a>
+        </div>
+
+        <div class="cartao">
+            <h3>Ministério da Justiça</h3>
+            <p>
+                Orientações para identificar golpes e
+                proteger informações pessoais.
+            </p>
+            <a href="https://www.gov.br/mj/pt-br/assuntos/noticias/veja-como-se-proteger-de-golpes-na-internet-e-orientar-sua-familia"
+               target="_blank"
+               rel="noopener noreferrer">
+                Acessar orientações
+            </a>
+        </div>
+
+        <div class="cartao">
+            <h3>Gabinete de Segurança Institucional</h3>
+            <p>
+                Coletânea de materiais educativos
+                sobre cibersegurança.
+            </p>
+            <a href="https://www.gov.br/gsi/pt-br/assuntos/seguranca-da-informacao-e-cibernetica/cibereducacao"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar materiais
+            </a>
+        </div>
+
+    </div>
+
+    <p class="aviso-fontes">
+        Os materiais externos são de responsabilidade
+        de suas respectivas instituições. Consulte as
+        fontes oficiais para informações atualizadas.
+    </p>
+
+</section>
+
+    </main>
+
+    <footer>
+
+    <h3>Conecte-se com Segurança</h3>
+
+    <p>
+        Projeto de Extensão Universitária
+    </p>
+
+    <p>
+        Curso: Ciências da Computação
+    </p>
+
+    <p>
+        Instituição: Unopar
+    </p>
+
+    <p>
+        Desenvolvido com HTML, CSS e JavaScript.
+    </p>
+
+    <p>
+        © 2026 - Conecte-se com Segurança
+    </p>
+
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
